@@ -22,7 +22,7 @@ const CONFIG = {
    Recomendado seguir tu propio patrón: NOMBRE-INICIALES0000
    (igual que ya usas en MASCOTAS1-QR), sin espacios ni tildes.
    ═══════════════════════════════════════════════════════════════ */
-  petId: "MIKI-QR0000",
+  petId: "ENERG-QR0000",
 /* ═══════════════════════════════════════════════════════════════
    FIN CAMBIAR-AQUI-PETID
    ═══════════════════════════════════════════════════════════════ */
